@@ -1,0 +1,6 @@
+.controls { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--s1); }
+.controls .btn { display: grid; place-items: center; padding: 12px 0; }
+.match { display: flex; gap: var(--s1); }
+.match .row:first-child { flex: 1; min-width: 0; }
+.match .icon { width: 56px; justify-content: center; flex: none; }
+.match small { display: block; color: var(--muted); }

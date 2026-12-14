@@ -1,0 +1,18 @@
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s1); }
+.tiles .card { padding: var(--s2) var(--s1); text-align: center; }
+.tiles strong { display: block; font: 700 24px var(--display); }
+.tiles small { color: var(--muted); }
+.donut { display: flex; align-items: center; gap: var(--s3); }
+.donut svg { width: 120px; flex: none; transform: rotate(-90deg); }
+.donut circle { fill: none; stroke-width: 6; }
+.donut ul { list-style: none; }
+.donut i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: var(--s1); }
+.bars { display: flex; gap: var(--s1); margin-top: var(--s2); text-align: center; }
+.bars > div { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.bars span { height: 80px; display: flex; }
+.bars b { flex: 1; background: var(--accent); border-radius: 4px; transform-origin: bottom; animation: grow calc(0.5s * var(--speed, 1)) ease backwards; }
+.award { display: flex; align-items: center; gap: var(--s2); justify-content: flex-start; }
+.award small { display: block; color: var(--muted); }
+.award.done svg { color: var(--accent); }
+.award:not(.done) { opacity: 0.55; }
+@keyframes grow { from { transform: scaleY(0); } }
